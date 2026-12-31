@@ -1,0 +1,11 @@
+/build/
+/dist/
+/.sdk/
+__pycache__/
+*.dll
+*.lib
+*.pdb
+Thumbs.db
+.DS_Store
+# Made from the games: never publish them.
+/held-models/
